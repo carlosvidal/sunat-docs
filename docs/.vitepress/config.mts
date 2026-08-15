@@ -60,6 +60,7 @@ export default defineConfig({
         text: 'Operación',
         items: [
           { text: 'Emisión asíncrona y webhooks', link: '/guia/asincrono' },
+          { text: 'Conciliar con el SIRE (RVIE)', link: '/guia/sire' },
           { text: 'Backoffice', link: '/guia/backoffice' },
           { text: 'Pasar a producción', link: '/guia/produccion' },
         ],
